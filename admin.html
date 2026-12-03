@@ -1,0 +1,111 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <title>Café inni Gel</title>
+    <link rel="icon" type="image/favicon.jpg" href="favicon.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="description" content="Café inni Gel is a cozy café offering freshly made drinks, sweet treats, and moments worth slowing down for.">
+    <meta name="author" content="Angelou Caldelero">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="admin.css">
+    <script src="common.js" defer></script>
+    <script src="admin.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar container has-cart">
+        <a class="brand navbar-brand" href="index.html"><span>Café</span><span class="brand-mark"><span>in</span><span>ni</span></span><span>Gel</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
+        </ul>
+        <a class="cart-icon-link" href="cart.html" aria-label="Shopping cart, 0 items" title="Shopping cart"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM6.2 6l.5 2h12.7l-1.6 6.1a2 2 0 0 1-1.9 1.5H8.1a2 2 0 0 1-1.9-1.5L3.8 3H1V1h4.4l.7 3H22l-2.2 8.6a4 4 0 0 1-3.9 3H8.1a4 4 0 0 1-3.9-3L2.3 6h3.9Z"/></svg><span class="cart-count" aria-hidden="true">0</span></a>
+        <a class="admin-icon-link active" data-admin-link href="admin.html" aria-label="Admin" title="Admin"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z"/></svg></a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+<main class="admin-wrap">
+    <p class="eyebrow">CAFÉ INNI GEL</p>
+    <div class="admin-heading-row">
+        <h1>Admin Dashboard</h1>
+        <button id="adminLogout" class="admin-logout" type="button" hidden>Log Out</button>
+    </div>
+    <p class="muted">Manage customer orders, product availability, and stock notes.</p>
+    <section class="admin-panel" id="adminLogin" hidden>
+        <h2>Admin Login</h2>
+        <p class="muted">Enter the admin PIN to open the dashboard.</p>
+        <label for="adminPin">Admin PIN</label>
+        <input id="adminPin" type="password" placeholder="Enter admin PIN">
+        <button id="adminLoginButton" type="button">Log In</button>
+        <p id="loginFeedback" role="status"></p>
+    </section>
+    <div id="adminDashboard" hidden>
+        <section class="admin-panel">
+            <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
+                <h2>Customer Messages <span id="messageCount" class="message-count">0</span></h2>
+                <button id="clearMessages" type="button">Clear All Messages</button>
+            </div>
+            <p class="muted">Messages submitted from the Contact page appear below.</p>
+            <div id="messagesList" class="messages-list">
+                <p class="muted">No customer messages yet.</p>
+            </div>
+        </section>
+        <section class="admin-panel">
+            <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
+                <h2>Customer Reviews <span id="reviewCount" class="message-count">0</span></h2>
+                <button id="clearReviews" type="button">Clear All Reviews</button>
+            </div>
+            <p class="muted">Reviews submitted from the Contact page appear below.</p>
+            <div id="reviewsList" class="messages-list">
+                <p class="muted">No customer reviews yet.</p>
+            </div>
+        </section>
+        <section class="admin-panel">
+            <h2>Customer Orders</h2>
+            <p class="muted">Orders placed from the Menu page appear below on this browser.</p>
+            <div class="admin-table-wrap">
+                <table class="admin-table">
+                    <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Note</th><th>Status</th></tr></thead>
+                    <tbody id="ordersTable"><tr><td colspan="6">No customer orders yet.</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+        <section class="admin-panel">
+            <h2>Product Availability & Notes</h2>
+            <p class="muted">Update the available quantity and add a note such as “Available”, “Almost sold out”, or “Out of stock”.</p>
+            <form id="addProductForm" class="product-form">
+                <label>Product name<input id="newProductName" type="text" required></label>
+                <label>Category<select id="newProductCategory"><option value="coffee">Coffee</option><option value="non-coffee">Non-Coffee</option><option value="treats">Pastries</option></select></label>
+                <label>Price<input id="newProductPrice" type="number" min="1" step="1" required></label>
+                <label>Stock<input id="newProductStock" type="number" min="0" step="1" value="20" required></label>
+                <button type="submit">Add Product</button>
+            </form>
+            <div id="stockList"></div>
+            <button id="saveStock" type="button">Save Product Availability</button>
+            <p id="stockFeedback" role="status"></p>
+        </section>
+    </div>
+</main>
+<footer class="footer">
+    <div class="container footer-inner">
+        <a class="brand footer-brand" href="index.html"><span>Café</span><span class="brand-mark"><span>in</span><span>ni</span></span><span>Gel</span></a>
+        <p>© <span class="year"></span> Café inni Gel. All rights reserved.</p>
+        <p class="footer-note">A cozy place for your everyday pause.</p>
+        <div class="footer-social-links" aria-label="Café Inni Gel social media">
+            <a href="https://facebook.com/cafeniingel" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.6 1.7-1.6h1.7V4.8c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.5v3h2.7v8h3.3Z"/></svg></a>
+            <a href="https://instagram.com/cafeniingel" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm9.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg></a>
+            <a href="https://tiktok.com/@cafeniingel" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.4 2h3c.2 1.8 1.2 3.5 2.7 4.6.8.6 1.7 1 2.7 1.2v3.1a9.7 9.7 0 0 1-5.4-1.7v7.1a6.3 6.3 0 1 1-5.4-6.2v3.2a3.2 3.2 0 1 0 2.3 3.1V2h.1Z"/></svg></a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

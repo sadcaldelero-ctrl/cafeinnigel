@@ -1,0 +1,360 @@
+body {
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+.admin-wrap {
+    flex:1;
+    max-width:1100px;
+    margin:48px auto;
+    padding:0 22px;
+    color:var(--text);
+}
+
+.admin-heading-row {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    flex-wrap:wrap;
+}
+
+.admin-heading-row h1 {
+    font:600 clamp(2.8rem,6vw,4.5rem)/1 var(--heading);
+    margin:8px 0 14px;
+}
+
+.admin-logout {
+    padding:10px 18px;
+    border:0;
+    border-radius:999px;
+    background:var(--accent);
+    color:var(--text);
+    font-weight:700;
+    cursor:pointer;
+}
+
+.admin-logout[hidden] {
+    display:none;
+}
+
+.admin-panel {
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:24px;
+    margin:22px 0;
+}
+
+.admin-panel {
+    padding:clamp(20px,3vw,34px);
+    border-radius:18px;
+    box-shadow:0 20px 55px rgba(0,0,0,.2);
+}
+
+.admin-panel h2 {
+    font:600 clamp(1.9rem,4vw,2.7rem)/1.1 var(--heading);
+}
+
+.admin-panel input,
+.admin-panel textarea,
+.order-checkout input,
+.order-checkout textarea {
+    display:block;
+    width:100%;
+    box-sizing:border-box;
+    padding:12px;
+    margin:7px 0 16px;
+    border:1px solid var(--line);
+    border-radius:7px;
+    background:var(--bg);
+    color:var(--text);
+}
+
+.admin-panel input,
+.admin-panel textarea {
+    border-radius:9px;
+}
+
+.admin-panel button,
+.order-checkout button {
+    padding:11px 18px;
+    border:0;
+    border-radius:7px;
+    cursor:pointer;
+    background:var(--accent);
+    color:var(--text);
+    font-weight:700;
+    margin:5px 5px 5px 0;
+}
+
+.admin-panel button {
+    border-radius:999px;
+}
+
+.admin-table {
+    width:100%;
+    border-collapse:collapse;
+    overflow-wrap:anywhere;
+}
+
+.admin-table th,
+.admin-table td {
+    padding:12px;
+    text-align:left;
+    border-bottom:1px solid var(--line);
+}
+
+.admin-table th {
+    color:var(--accent-light);
+    font-size:.8rem;
+}
+
+.admin-table td {
+    color:var(--text);
+    font-size:.88rem;
+}
+
+.admin-table select {
+    padding:8px;
+    background:var(--bg);
+    color:var(--text);
+    border:1px solid var(--line);
+    border-radius:6px;
+}
+
+.admin-table-wrap {
+    overflow-x:auto;
+}
+
+.stock-row {
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 2fr;
+    gap:12px;
+    align-items:center;
+    padding:12px 0;
+    border-bottom:1px solid var(--line);
+}
+
+.stock-row {
+    grid-template-columns:1.5fr 1fr 1fr auto 1fr;
+}
+
+.stock-row input {
+    margin:0;
+}
+
+.stock-remove {
+    padding:8px 12px!important;
+    background:transparent!important;
+    border:1px solid var(--line)!important;
+    color:#8f3e2c!important;
+}
+
+.muted {
+    color:var(--muted);
+}
+
+.product-form {
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr auto;
+    align-items:end;
+    gap:10px;
+    margin:18px 0;
+    padding:18px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:var(--bg);
+}
+
+.product-form label {
+    color:var(--muted);
+    font-size:.75rem;
+}
+
+.product-form input,
+.product-form select {
+    margin:6px 0 0!important;
+}
+
+.product-form button {
+    margin:0!important;
+}
+
+.message-count {
+    display:inline-grid;
+    min-width:28px;
+    height:28px;
+    margin-left:6px;
+    place-items:center;
+    border-radius:999px;
+    background:var(--accent);
+    color:var(--text);
+    font:700 .72rem var(--body);
+}
+
+.messages-list {
+    display:grid;
+    gap:12px;
+    margin-top:18px;
+}
+
+.message-card {
+    padding:16px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:var(--bg);
+}
+
+.message-card.is-unread {
+    border-left:4px solid var(--accent);
+}
+
+.message-card-header {
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.message-card h3 {
+    margin:0;
+    font-size:1.1rem;
+}
+
+.message-card-meta {
+    color:var(--muted);
+    font-size:.72rem;
+}
+
+.message-card p {
+    margin:10px 0;
+    color:var(--text);
+    white-space:pre-wrap;
+}
+
+.message-card-actions {
+    display:flex;
+    gap:8px;
+}
+
+.message-card-actions button {
+    min-height:34px!important;
+    margin:0!important;
+    padding:7px 12px!important;
+    font-size:.72rem;
+}
+
+.message-card-actions .delete-message {
+    border:1px solid var(--line)!important;
+    background:transparent!important;
+    color:#8f3e2c!important;
+}
+
+.review-card {
+    padding:16px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:var(--bg);
+}
+
+.review-card-header {
+    display:flex;
+    justify-content:space-between;
+    align-items:start;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.review-card h3 {
+    margin:0;
+    font-size:1.05rem;
+}
+
+.review-card-stars {
+    color:var(--accent);
+    letter-spacing:3px;
+    font-size:.82rem;
+}
+
+.review-card-meta {
+    color:var(--muted);
+    font-size:.72rem;
+}
+
+.review-card p {
+    margin:9px 0 12px;
+    white-space:pre-wrap;
+}
+
+.delete-review {
+    min-height:34px!important;
+    margin:0!important;
+    padding:7px 12px!important;
+    border:1px solid var(--line)!important;
+    border-radius:999px;
+    background:transparent!important;
+    color:#8f3e2c!important;
+    font-size:.72rem;
+}
+
+@media(max-width:800px) {
+    .product-form {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .product-form label:first-child {
+        grid-column:1/-1;
+    }
+
+    .stock-row {
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:650px) {
+    .stock-row {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .admin-table th,
+    .admin-table td {
+        padding:8px;
+        font-size:13px;
+    }
+}
+
+@media(max-width:650px) {
+    .stock-row {
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+
+    .admin-panel {
+        overflow:hidden;
+    }
+}
+
+@media(max-width:520px) {
+    .product-form {
+        grid-template-columns:1fr;
+    }
+
+    .product-form label:first-child {
+        grid-column:auto;
+    }
+
+    .stock-row {
+        grid-template-columns:1fr;
+    }
+
+    .admin-table {
+        min-width:720px;
+    }
+
+    .scroll-to-top {
+        right:16px;
+        bottom:16px;
+    }
+}

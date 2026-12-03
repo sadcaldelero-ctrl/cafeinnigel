@@ -1,0 +1,178 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <title>Café inni Gel</title>
+    <link rel="icon" type="image/favicon.jpg" href="favicon.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="description" content="Café inni Gel is a cozy café offering freshly made drinks, sweet treats, and moments worth slowing down for.">
+    <meta name="author" content="Angelou Caldelero">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="menu.css">
+    <script src="common.js" defer></script>
+    <script src="menu.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar container has-cart">
+            <a class="brand navbar-brand" href="index.html">
+                <span>Café</span>
+                <span class="brand-mark"><span>in</span><span>ni</span></span>
+                <span>Gel</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a class="active" href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="track-order.html">Track Order</a></li>
+            </ul>
+            <a class="cart-icon-link" href="cart.html" aria-label="Shopping cart, 0 items" title="Shopping cart">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM6.2 6l.5 2h12.7l-1.6 6.1a2 2 0 0 1-1.9 1.5H8.1a2 2 0 0 1-1.9-1.5L3.8 3H1V1h4.4l.7 3H22l-2.2 8.6a4 4 0 0 1-3.9 3H8.1a4 4 0 0 1-3.9-3L2.3 6h3.9Z"/></svg>
+                <span class="cart-count" aria-hidden="true">0</span>
+            </a>
+            <a class="admin-icon-link" data-admin-link href="admin.html" aria-label="Admin" title="Admin">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z"/></svg>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        </nav>
+    </header>
+    <main>
+        <section class="menu-header">
+        <div class="menu-header-content">
+                <p class="eyebrow">A PLACE TO FEEL AT HOME</p>
+                <h1>Menu</h1>
+                <p>Discover our selection of drinks and treats.</p>
+            </div>
+        </section>
+        <div id="menuContent">
+            <section class="menu-area">
+            <div class="menu-toolbar">
+            <label class="search-wrap" for="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search drinks and treats..."></label>
+            <div class="filters">
+                <button class="active" data-filter="all">All</button>
+                <button data-filter="coffee">Coffee</button>
+                <button data-filter="non-coffee">Non-coffee</button>
+                <button data-filter="treats">Treats</button>
+            </div>
+            </div>
+            <div class="menu-grid" id="items">
+                <article class="menu-card" data-cat="coffee">
+                    <div class="menu-product-art latte-art">01</div>
+                    <span>COFFEE</span>
+                    <h3>Classic Latte</h3>
+                    <p class="product-description" hidden>Smooth espresso with creamy milk.</p>
+                    <b>₱120</b>
+                    <button class="add" data-name="Classic Latte" data-price="120">Add +</button>
+                </article>
+                <article class="menu-card" data-cat="coffee">
+                    <div class="menu-product-art mocha-art">02</div>
+                    <span>COFFEE</span>
+                    <h3>Chocolate Mocha</h3>
+                    <p class="product-description" hidden>Espresso with rich chocolate notes.</p>
+                    <b>₱135</b>
+                    <button class="add" data-name="Chocolate Mocha" data-price="135">Add +</button>
+                </article>
+                <article class="menu-card" data-cat="coffee">
+                    <div class="menu-product-art americano-art">03</div>
+                    <span>COFFEE</span>
+                    <h3>Iced Americano</h3><p class="product-description" hidden>Bold espresso served over ice.</p>
+                    <b>₱110</b>
+                    <button class="add" data-name="Iced Americano" data-price="110">Add +</button>
+                </article>
+                <article class="menu-card" data-cat="non-coffee">
+                    <div class="menu-product-art matcha-art">04</div>
+                    <span>NON-COFFEE</span>
+                    <h3>Iced Matcha</h3><p class="product-description" hidden>Earthy matcha with chilled milk.</p>
+                    <b>₱130</b>
+                    <button class="add" data-name="Iced Matcha" data-price="130">Add +</button>
+                </article>
+                <article class="menu-card" data-cat="non-coffee">
+                    <div class="menu-product-art strawberry-art">05</div>
+                    <span>NON-COFFEE</span>
+                    <h3>Strawberry Milk</h3><p class="product-description" hidden>Sweet strawberry and cold milk.</p>
+                    <b>₱125</b><button class="add" data-name="Strawberry Milk" data-price="125">Add +</button>
+                </article>
+                <article class="menu-card" data-cat="treats">
+                    <div class="menu-product-art cake-art">06</div>
+                    <span>TREATS</span>
+                    <h3>Slice of Cake</h3>
+                    <p class="product-description" hidden>A sweet companion to your drink.</p>
+                    <b>₱95</b>
+                    <button class="add" data-name="Slice of Cake" data-price="95">Add +</button>
+                </article>
+                </div>
+                <p class="no-results" id="noResults" hidden>No menu items found. Try another search.</p>
+                <dialog class="product-description-modal" id="productDescriptionModal" aria-labelledby="productDescriptionTitle">
+                    <div class="product-description-card">
+                        <button class="product-description-close" id="closeProductDescription" type="button" aria-label="Close product description">×</button>
+                        <p class="eyebrow">ABOUT THIS PICK</p>
+                        <img id="productDescriptionImage" src="images/latte.jpg" alt="">
+                        <h2 id="productDescriptionTitle"></h2>
+                        <p id="productDescriptionText"></p>
+                    </div>
+                </dialog>
+                <dialog class="customize-modal" id="customizeModal" aria-labelledby="customizeTitle">
+                    <form method="dialog" id="customizeForm" class="customize-card">
+                        <button class="modal-close" id="closeCustomize" value="cancel" type="submit" aria-label="Close customization">×</button>
+                        <p class="eyebrow">MAKE IT YOURS</p>
+                        <h2 id="customizeTitle">Customize item</h2>
+                        <p id="customizeProduct" class="customize-product"></p>
+                        <fieldset class="customize-options">
+                            <legend>Size</legend>
+                            <label><input type="radio" name="size" value="Small" checked> Small</label>
+                            <label><input type="radio" name="size" value="Medium"> Medium <span>+₱15</span></label>
+                            <label><input type="radio" name="size" value="Large"> Large <span>+₱25</span></label>
+                        </fieldset>
+                        <div class="customize-columns">
+                            <label>Sugar level
+                                <select id="sugarLevel">
+                                    <option>Regular</option>
+                                    <option>Less sugar</option>
+                                    <option>Half sugar</option>
+                                    <option>No sugar</option>
+                                </select>
+                            </label>
+                            <label>Ice level
+                                <select id="iceLevel">
+                                    <option>Regular ice</option>
+                                    <option>Less ice</option>
+                                    <option>No ice</option>
+                                </select>
+                            </label>
+                        </div>
+                        <fieldset class="customize-options extras-options">
+                            <legend>Extras</legend>
+                            <label><input type="checkbox" value="Pearls" data-extra-price="25"> Pearls <span>+₱25</span></label>
+                            <label><input type="checkbox" value="Cream puff" data-extra-price="35"> Cream puff <span>+₱35</span></label>
+                            <label><input type="checkbox" value="Extra shot" data-extra-price="40"> Extra shot <span>+₱40</span></label>
+                        </fieldset>
+                        <div class="customize-footer">
+                            <strong id="customizePrice">₱0.00</strong>
+                            <button class="button button-primary" id="confirmCustomize" value="default" type="submit">Add to order</button>
+                        </div>
+                    </form>
+                </dialog>
+            </section>
+        </div>
+        </main>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="brand footer-brand" href="index.html"><span>Café</span><span class="brand-mark"><span>in</span><span>ni</span></span><span>Gel</span></a>
+            <p>© <span class="year"></span> Café Niin Gel. All rights reserved.</p>
+            <p class="footer-note">A cozy place for your everyday pause.</p>
+            <div class="footer-social-links" aria-label="Café Inni Gel social media">
+                <a href="https://facebook.com/cafeniingel" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.6 1.7-1.6h1.7V4.8c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.5v3h2.7v8h3.3Z"/></svg></a>
+                <a href="https://instagram.com/cafeniingel" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm9.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg></a>
+                <a href="https://tiktok.com/@cafeniingel" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.4 2h3c.2 1.8 1.2 3.5 2.7 4.6.8.6 1.7 1 2.7 1.2v3.1a9.7 9.7 0 0 1-5.4-1.7v7.1a6.3 6.3 0 1 1-5.4-6.2v3.2a3.2 3.2 0 1 0 2.3 3.1V2h.1Z"/></svg></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

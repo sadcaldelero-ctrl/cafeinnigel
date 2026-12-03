@@ -1,0 +1,94 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <title>Café inni Gel</title>
+    <link rel="icon" type="image/favicon.jpg" href="favicon.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="description" content="Café inni Gel is a cozy café offering freshly made drinks, sweet treats, and moments worth slowing down for.">
+    <meta name="author" content="Angelou Caldelero">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="menu.css">
+    <script src="common.js" defer></script>
+    <script src="cart.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container has-cart">
+            <a class="brand navbar-brand" href="index.html">
+                <span>Café</span>
+                <span class="brand-mark"><span>in</span><span>ni</span></span>
+                <span>Gel</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="track-order.html">Track Order</a></li>
+            </ul>
+            <a class="cart-icon-link active" href="cart.html" aria-label="Shopping cart, 0 items" title="Shopping cart">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM6.2 6l.5 2h12.7l-1.6 6.1a2 2 0 0 1-1.9 1.5H8.1a2 2 0 0 1-1.9-1.5L3.8 3H1V1h4.4l.7 3H22l-2.2 8.6a4 4 0 0 1-3.9 3H8.1a4 4 0 0 1-3.9-3L2.3 6h3.9Z"/></svg>
+                <span class="cart-count" aria-hidden="true">0</span>
+            </a>
+            <a class="admin-icon-link" data-admin-link href="admin.html" aria-label="Admin" title="Admin">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z"/></svg>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        </nav>
+    </header>
+    <main>
+        <section class="cart-page menu-area">
+            <header class="cart-page-header">
+                <p class="eyebrow">YOUR PICKS</p>
+                <h1>Your little order</h1>
+                <p>Review your items and add your order details.</p>
+            </header>
+            <aside class="cart" id="cart">
+                <div class="cart-summary">
+                    <h2>Order summary</h2>
+                    <div id="cart-items">No items added yet.</div>
+                    <strong id="total">Total: ₱0.00</strong>
+                </div>
+                <button id="clear" type="button">Clear order</button>
+            </aside>
+            <section class="order-checkout" aria-labelledby="orderDetailsTitle">
+                <p class="eyebrow">CHECKOUT</p>
+                <h2 id="orderDetailsTitle">Order Details</h2>
+                <p>Tell us how to prepare and hand off your order.</p>
+                <form id="orderDetailsForm" class="checkout-fields">
+                    <label for="customerName">Your name
+                        <input id="customerName" type="text" placeholder="Full name" required>
+                    </label>
+                    <label for="customerContact">Contact number
+                        <input id="customerContact" type="tel" placeholder="09XX XXX XXXX" required>
+                    </label>
+                    <fieldset class="order-type">
+                        <legend>Order type</legend>
+                        <label><input type="radio" name="orderType" value="Dine-in" checked> Dine-in</label>
+                        <label><input type="radio" name="orderType" value="Takeout"> Takeout</label>
+                    </fieldset>
+                    <label for="customerNote">Order note
+                        <textarea id="customerNote" rows="3" placeholder="Pickup time or a note for the café"></textarea>
+                    </label>
+                    <button class="button button-primary" type="submit">Place order</button>
+                </form>
+                <p id="orderFeedback" class="form-feedback" role="status"></p>
+            </section>
+            <p class="hint">Demo ordering system. Orders are saved on this browser only.</p>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="brand footer-brand" href="index.html"><span>Café</span><span class="brand-mark"><span>in</span><span>ni</span></span><span>Gel</span></a>
+            <p>© <span class="year"></span> Café inni Gel. All rights reserved.</p>
+            <p class="footer-note">A cozy place for your everyday pause.</p>
+        </div>
+    </footer>
+</body>
+</html>
